@@ -1,23 +1,21 @@
 # Shivangi Sharma — Personal Portfolio
 
-A responsive personal portfolio website for **Shivangi Sharma**, showcasing experience, finance and analytics projects, skills, education and contact links.
+Responsive portfolio website for Shivangi Sharma, highlighting finance and business analytics, professional experience, projects, skills, education and contact details.
 
-## Built with
-- HTML5
-- CSS3 (responsive layout, custom visual system)
-- Vanilla JavaScript
+## Website
+Once the GitHub Pages deployment completes, the site is available at:
+https://shivangi7875.github.io/shivangi-portfolio/
+
+## Automatic deployment
+The workflow in `.github/workflows/pages.yml` publishes the website whenever changes are pushed to `main`. It also attempts to enable and configure GitHub Pages automatically.
+
+Check deployment progress under the repository's **Actions** tab. The published URL will appear in the **github-pages** deployment environment when the workflow succeeds.
 
 ## Run locally
 Open `index.html` in a browser. No build step or dependencies are required.
 
-## Deploy with GitHub Pages
-1. Open the repository **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select **main** and **/(root)**, then save.
-4. Your site will be published at: https://shivangi7875.github.io/shivangi-portfolio/
-
-## Update your information
-Edit `index.html` to change profile content, links, experience and projects. Edit `style.css` to adjust colours and layout.
+## Update your portfolio
+Edit `index.html` for profile content, experience, projects, education and links. Edit `style.css` for design and `script.js` for navigation behaviour.
 
 ---
 © 2026 Shivangi Sharma
