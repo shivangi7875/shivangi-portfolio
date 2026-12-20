@@ -29,3 +29,26 @@ body{background:var(--paper)}
 .reveal.is-visible{opacity:1;transform:translateY(0)}
 .nav a.active{color:#e0bd85}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* Contrast correction: the hero uses a deep navy canvas so all light text is readable. */
+.hero{
+  background:#243b53;
+  box-shadow:0 0 0 100vmax #243b53;
+  clip-path:inset(0 -100vmax);
+  color:#fff;
+}
+.hero:before{
+  background:radial-gradient(ellipse at 72% 48%,rgba(198,155,98,.18),transparent 62%);
+}
+.hero .eyebrow{color:#e2bd83}
+.hero .hello{color:#f4f0e8}
+.hero h1{color:#fff}
+.hero .hero-lead{color:#f4f0e8}
+.hero .hero-lead strong{color:#fff}
+.hero .hero-desc{color:#e1e7ef}
+.hero .hero-meta,.hero .scroll-cue{color:#d0d8e2}
+.hero .text-link{color:#f4f0e8}
+.hero .visual-index{color:#d0d8e2}
+@media(max-width:700px){
+ .hero{box-shadow:0 0 0 100vmax #243b53;clip-path:inset(0 -100vmax)}
+}
